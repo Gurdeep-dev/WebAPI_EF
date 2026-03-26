@@ -1,0 +1,6 @@
+@WebAPI_EF_HostAddress = http://localhost:5281
+
+GET {{WebAPI_EF_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
